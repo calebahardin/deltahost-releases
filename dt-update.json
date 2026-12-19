@@ -1,5 +1,16 @@
 {
   "version": "1.0.16",
-  "notes": "# DT Effects 1.0.16\n\n**New effect \u2014 DT De-Esser**\n- A new transparent, level-independent **DT De-Esser** joins the DT stock set (VST3 + AU).\n- One **Threshold** behaves the same on a whisper or a belt \u2014 it measures sibilance\n  against the voice's *own* running level, not a fixed dB line, so it follows the\n  performance rather than the fader.\n- **Split** mode cuts only the sibilant band with a phase-clean subtractive filter\n  (nothing to hear when it isn't working); **Wide** mode ducks the whole signal for a\n  classic broadband de-ess.\n- **Vocal** detection only reacts to real sibilance, leaving \"f\", \"th\" and air alone;\n  switch to **Any Source** to tame buses, cymbals, and hats.\n- **Frequency** + **Band Top**, **Range** (max cut), **Release**, and a **Listen**\n  button to audition exactly what's being removed \u2014 plus curated presets for bright,\n  deep, rap/speech, and mix-bus duty.\n- Fully delay-compensated (~4 ms lookahead/linear-phase latency reported to the host).",
-  "mac": { "url": "https://github.com/calebahardin/deltahost-releases/releases/download/dt-v1.0.16/DT-Effects-1.0.16-macOS.zip", "sha256": "d3c2b70c0253474e3b9708651ba4a1d37ef375c047f2078152de12de625aae49" }
+  "notes": "# DT Effects 1.0.16\n\n**New effect — DT De-Esser**\n- A new transparent, level-independent **DT De-Esser** joins the DT stock set (VST3 + AU).\n- One **Threshold** behaves the same on a whisper or a belt — it measures sibilance\n  against the voice's *own* running level, not a fixed dB line, so it follows the\n  performance rather than the fader.\n- **Split** mode cuts only the sibilant band with a phase-clean subtractive filter\n  (nothing to hear when it isn't working); **Wide** mode ducks the whole signal for a\n  classic broadband de-ess.\n- **Vocal** detection only reacts to real sibilance, leaving \"f\", \"th\" and air alone;\n  switch to **Any Source** to tame buses, cymbals, and hats.\n- **Frequency** + **Band Top**, **Range** (max cut), **Release**, and a **Listen**\n  button to audition exactly what's being removed — plus curated presets for bright,\n  deep, rap/speech, and mix-bus duty.\n- Fully delay-compensated (~4 ms lookahead/linear-phase latency reported to the host).",
+  "mac": {
+    "url": "https://github.com/calebahardin/deltahost-releases/releases/download/dt-v1.0.16/DT-Effects-1.0.16-macOS.zip",
+    "sha256": "d3c2b70c0253474e3b9708651ba4a1d37ef375c047f2078152de12de625aae49"
+  },
+  "winInstaller": {
+    "url": "https://github.com/calebahardin/deltahost-releases/releases/download/dt-v1.0.16/DT-Effects-1.0.16-Windows.exe",
+    "sha256": "fdb78fd6c6b176c9a4f1d8e2fa0db2e0da51a27f0421900c8b15b7d5e7494939"
+  },
+  "win": {
+    "url": "https://github.com/calebahardin/deltahost-releases/releases/download/dt-v1.0.16/DT-Effects-1.0.16-Windows.zip",
+    "sha256": "3f05f540d8d0aa4ee22f9cd1f9bf31ec93af1e0332e39d71bdf85852cd07250d"
+  }
 }
