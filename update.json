@@ -1,5 +1,16 @@
 {
   "version": "0.4.55",
-  "notes": "# EXCESS 0.4.55\n\n**New effect \u2014 De-Esser**\n- A transparent, level-independent **De-Esser** joins the built-in effect list.\n- One **Threshold** behaves the same on a whisper or a belt \u2014 it measures sibilance\n  against the voice's *own* running level, not a fixed dB line, so it tracks the\n  performance instead of the fader.\n- **Split** mode cuts only the sibilant band with a phase-clean subtractive filter\n  (nothing to hear when it isn't working); **Wide** mode ducks the whole signal for a\n  classic broadband de-ess.\n- **Vocal** detection only reacts to real sibilance, leaving \"f\", \"th\" and air alone;\n  switch to **Any Source** to tame buses, cymbals, and hats.\n- **Frequency** + **Band Top**, **Range** (max cut), **Release**, and a **Listen**\n  button to audition exactly what's being removed \u2014 plus curated presets for bright,\n  deep, rap/speech, and mix-bus duty.\n- Fully delay-compensated (~4 ms lookahead/linear-phase latency reported to the host).",
-  "mac": { "url": "https://github.com/calebahardin/deltahost-releases/releases/download/v0.4.55/DeltaHost-0.4.55-macOS.zip", "sha256": "12c5ce4544db215770d8c3cf74bdb8cae4a74d490f0204863aab1e108b2f039a" }
+  "notes": "# EXCESS 0.4.55\n\n**New effect — De-Esser**\n- A transparent, level-independent **De-Esser** joins the built-in effect list.\n- One **Threshold** behaves the same on a whisper or a belt — it measures sibilance\n  against the voice's *own* running level, not a fixed dB line, so it tracks the\n  performance instead of the fader.\n- **Split** mode cuts only the sibilant band with a phase-clean subtractive filter\n  (nothing to hear when it isn't working); **Wide** mode ducks the whole signal for a\n  classic broadband de-ess.\n- **Vocal** detection only reacts to real sibilance, leaving \"f\", \"th\" and air alone;\n  switch to **Any Source** to tame buses, cymbals, and hats.\n- **Frequency** + **Band Top**, **Range** (max cut), **Release**, and a **Listen**\n  button to audition exactly what's being removed — plus curated presets for bright,\n  deep, rap/speech, and mix-bus duty.\n- Fully delay-compensated (~4 ms lookahead/linear-phase latency reported to the host).",
+  "mac": {
+    "url": "https://github.com/calebahardin/deltahost-releases/releases/download/v0.4.55/DeltaHost-0.4.55-macOS.zip",
+    "sha256": "12c5ce4544db215770d8c3cf74bdb8cae4a74d490f0204863aab1e108b2f039a"
+  },
+  "winInstaller": {
+    "url": "https://github.com/calebahardin/deltahost-releases/releases/download/v0.4.55/DeltaHost-0.4.55-Windows.exe",
+    "sha256": "f87b8388512635b0f6fc468a187434e98ea73e09c4fc62dded729c17a4b64c23"
+  },
+  "win": {
+    "url": "https://github.com/calebahardin/deltahost-releases/releases/download/v0.4.55/DeltaHost-0.4.55-Windows.zip",
+    "sha256": "8f122c8c5da2ef4f2a2dcfeaa496466f615ada8126e804a1b3bf4af504d03ee5"
+  }
 }
