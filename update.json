@@ -1,16 +1,5 @@
 {
-  "version": "0.4.54",
-  "notes": "# EXCESS 0.4.54\n\n**Visualizers**\n- **Tremolo:** fixed the waveform clipping off the bottom of the panel at higher Depth —\n  the whole wave now stays cleanly below the rate readout at any depth, with a subtle,\n  epilepsy-safe on-beat glow.\n- **Phaser:** brand-new \"Notch Field\" display — moving notches drift across a soft\n  spectrum field so you can read the sweep at a glance; clean and calm (no motion\n  sickness), and it tracks the real sweep rate.\n- **Flanger:** fixed the high-end \"scrunch\" — the top of the sweep stays clear in motion.\n\n**Learn / dynamics**\n- **Compressor & Multiband Comp:** more accurate **Learn** (loudness-weighted analysis,\n  slightly longer learn window). Multiband **M/S/B** buttons now stay centered under each\n  band as you drag the crossovers, and a stray glyph on the Learn button is fixed.\n\n**Layout & fixes**\n- **EQ & Reverb:** band dials and their readouts are centered and no longer crowd the\n  band buttons or the band name.\n- **Auto Filter:** widened so the full \"Unipolar\"/\"Bipolar\" label is visible.\n- **Trance Gate:** custom step counts (e.g. 7 or 11) now loop cleanly instead of\n  restarting mid-cycle; 4/8/16/32 still lock to the downbeat.\n- **Multiband Exciter:** hardened against a rare runaway \"feedback\"-like roar when many\n  bands are driven hard (and against bad host samples) — no change to the normal sound.\n- Broader \"steer the eye\" layout polish across the DT standalone effects.",
-  "mac": {
-    "url": "https://github.com/calebahardin/deltahost-releases/releases/download/v0.4.54/DeltaHost-0.4.54-macOS.zip",
-    "sha256": "41be83ec0bfa9adca363cb7e27e2c795260bbaad28cb5491142a34fb14613467"
-  },
-  "winInstaller": {
-    "url": "https://github.com/calebahardin/deltahost-releases/releases/download/v0.4.54/DeltaHost-0.4.54-Windows.exe",
-    "sha256": "96fd555a6cf2ea3a006ccfa0d4d72b1077aa359d08ff54d22ef488d957528516"
-  },
-  "win": {
-    "url": "https://github.com/calebahardin/deltahost-releases/releases/download/v0.4.54/DeltaHost-0.4.54-Windows.zip",
-    "sha256": "0770ecfedf013f6d316ca11e7a6f77a8929ddf7a95e8d0280c598a6adfc4f85e"
-  }
+  "version": "0.4.55",
+  "notes": "# EXCESS 0.4.55\n\n**New effect \u2014 De-Esser**\n- A transparent, level-independent **De-Esser** joins the built-in effect list.\n- One **Threshold** behaves the same on a whisper or a belt \u2014 it measures sibilance\n  against the voice's *own* running level, not a fixed dB line, so it tracks the\n  performance instead of the fader.\n- **Split** mode cuts only the sibilant band with a phase-clean subtractive filter\n  (nothing to hear when it isn't working); **Wide** mode ducks the whole signal for a\n  classic broadband de-ess.\n- **Vocal** detection only reacts to real sibilance, leaving \"f\", \"th\" and air alone;\n  switch to **Any Source** to tame buses, cymbals, and hats.\n- **Frequency** + **Band Top**, **Range** (max cut), **Release**, and a **Listen**\n  button to audition exactly what's being removed \u2014 plus curated presets for bright,\n  deep, rap/speech, and mix-bus duty.\n- Fully delay-compensated (~4 ms lookahead/linear-phase latency reported to the host).",
+  "mac": { "url": "https://github.com/calebahardin/deltahost-releases/releases/download/v0.4.55/DeltaHost-0.4.55-macOS.zip", "sha256": "12c5ce4544db215770d8c3cf74bdb8cae4a74d490f0204863aab1e108b2f039a" }
 }
